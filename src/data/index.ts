@@ -111,6 +111,99 @@ export const skills = {
   ],
 };
 
+export const products = [
+  {
+    id: 1,
+    title: "TicketDesk",
+    subtitle: "Support ticket system",
+    description:
+      "A support ticket system for companies in any industry. Employees raise a ticket without logging in, the team assigns and resolves it, and email keeps everyone updated.",
+    highlights: [
+      "Ticket raising without login",
+      "Assign and resolve workflow for the support team",
+      "Email updates from raise to close",
+    ],
+    tags: ["React.js", "Tailwind CSS", "REST API", "Email Notifications"],
+    category: "Support",
+    liveUrl: "https://ticket.harichtech.com",
+    githubUrl: "",
+    year: "2025",
+    status: "Live",
+  },
+  {
+    id: 2,
+    title: "Appointment System",
+    subtitle: "Online booking and scheduling",
+    description:
+      "An appointment booking system where clients can book slots online and teams can manage their schedule in one place.",
+    highlights: [
+      "Online booking flow for clients",
+      "Schedule and slot management",
+      "Clean, responsive booking interface",
+    ],
+    tags: ["React.js", "Tailwind CSS", "REST API", "Scheduling"],
+    category: "Booking",
+    liveUrl: "https://simplybookme.harichtech.com",
+    githubUrl: "",
+    year: "2025",
+    status: "Live",
+  },
+  {
+    id: 3,
+    title: "Channel Partner",
+    subtitle: "Personalized partner marketing",
+    description:
+      "A platform that empowers channel partners with AI-driven, personalized marketing content at scale.",
+    highlights: [
+      "AI-driven personalized marketing content",
+      "Built for channel partners to use at scale",
+      "Simple, partner-friendly dashboard",
+    ],
+    tags: ["React.js", "Tailwind CSS", "REST API", "AI"],
+    category: "Marketing",
+    liveUrl: "https://cp.harichtech.com",
+    githubUrl: "",
+    year: "2025",
+    status: "Live",
+  },
+  {
+    id: 4,
+    title: "Command Center",
+    subtitle: "Tasks, team and access",
+    description:
+      "One clear place to assign work, track time, manage leave and keep team access under control across the organisation.",
+    highlights: [
+      "Task assignment and time tracking",
+      "Leave management for the team",
+      "Role-based team access",
+    ],
+    tags: ["React.js", "Tailwind CSS", "REST API", "Access Control"],
+    category: "Operations",
+    liveUrl: "https://mycmd.harichtech.com",
+    githubUrl: "",
+    year: "2025",
+    status: "Live",
+  },
+  {
+    id: 5,
+    title: "CRM",
+    subtitle: "Leads, follow-ups and sales team",
+    description:
+      "A CRM to capture leads, never miss a follow-up, manage the sales team with permissions, and track sales analytics in one place.",
+    highlights: [
+      "Lead capture and follow-up reminders",
+      "Team management with permissions",
+      "Sales analytics and reports",
+    ],
+    tags: ["React.js", "Tailwind CSS", "REST API", "Analytics"],
+    category: "Sales",
+    liveUrl: "https://mycrm.harichtech.com",
+    githubUrl: "",
+    year: "2025",
+    status: "Live",
+  },
+];
+
 export const projects = [
   {
     id: 1,
@@ -248,8 +341,10 @@ export const navLinks = [
   { label: "Home", href: "#hero" },
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
+  { label: "Products", href: "#products" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
+  { label: "Services", href: "#services" },
   { label: "Contact", href: "#contact" },
 ];
 

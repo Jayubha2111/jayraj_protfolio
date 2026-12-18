@@ -1,12 +1,11 @@
 "use client";
 import PageLoader from "@/components/ui/PageLoader";
-import CustomCursor from "@/components/ui/CustomCursor";
 import Navbar from "@/components/ui/Navbar";
 import Footer from "@/components/ui/Footer";
-import ScrollProgress from "@/components/ui/ScrollProgress";
 import Hero from "@/components/sections/Hero";
 import About from "@/components/sections/About";
 import Experience from "@/components/sections/Experience";
+import Products from "@/components/sections/Products";
 import Projects from "@/components/sections/Projects";
 import Skills from "@/components/sections/Skills";
 import Services from "@/components/sections/Services";
@@ -17,13 +16,12 @@ export default function Home() {
   return (
     <>
       <PageLoader />
-      <CustomCursor />
-      <ScrollProgress />
       <Navbar />
-      <main className="bg-bg">
+      <main className="relative">
         <Hero />
         <About />
         <Experience />
+        <Products />
         <Projects />
         <Skills />
         <Services />
